@@ -4,7 +4,7 @@ set -e
 apt-get update -qq && apt-get install -y curl
 # 2. 拉公钥
 mkdir -p /root/.ssh
-curl -fsSL https://raw.githubusercontent.com/YoloBird/dotfiles/main/ssh/authorized_keys \
+curl -fsSL https://raw.githubusercontent.com/YoloBird/Remote-SSH/master/ssh/authorized_keys \
      -o /root/.ssh/authorized_keys
 # 3. 权限
 chmod 700 /root/.ssh
